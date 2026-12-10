@@ -1,26 +1,94 @@
-name: Android CI
+P3MH8 Warzone
+Gemini
+Gemini 4 Neon
+Ran for 7m 5s
 
-on:
-  push:
-    branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
+Action history
+Here are key actions taken for the app:
 
-jobs:
-  build:
+Built
+Your P3MH8_WARZONE Android tournament app is built and connected to Firebase Firestore and Google Sign-In with a Black & Red esports UI, custom launcher icon, and both the Player Portal and Admin Command Panel inside one role-secured app. Sign in with your Admin email (prempremyadav454@gmail.com) to open the Admin Dashboard directly (with a toggle to preview the Player view), while players sign in with Google and complete Mobile Number, Free Fire IGN, and UID registration before awaiting your approval.
+Verified Security Safeguards:
+Admin-Only Access & Account Gate: Only your verified Admin email (or UIDs explicitly added to the admins collection in Firebase Console) can access the Admin panel, create/edit/delete tournaments, publish winners, or approve, reject, and block players.
+Strict Room Vault Isolation: Custom Room IDs and Passwords are stored in a protected subcollection that Firestore denies to everyone except the Admin and players whose registration for that specific tournament is APPROVED.
+Player Data Privacy & Approval Enforcement: Player emails and phone numbers are restricted to the account owner and Admin only, and unapproved or blocked accounts cannot submit tournament registrations even outside the app UI.
+(Note: This Android project uses Firebase Google Sign-In and real-time in-app notifications provisioned automatically here; if you also want Phone/Email-Password sign-in, FCM push notifications, or a separate web portal connected to the same Firebase project, you can enable those providers in the Firebase Console.)
+Done bana ke do
+Gemini 4 Neon
+Ran for 1m 48s
 
-    runs-on: ubuntu-latest
+Action history
+Here are key actions taken for the app:
 
-    steps:
-    - uses: actions/checkout@v4
-    - name: set up JDK 11
-      uses: actions/setup-java@v4
-      with:
-        java-version: '11'
-        distribution: 'temurin'
-        cache: gradle
+Built
+Dono Player App aur Admin Panel complete ready aur live build ho chuke hain!
+Admin Panel (prempremyadav454@gmail.com): Sign-in karte hi direct Admin Command Dashboard khulega—top bar me PLAYER APP button se aap kabhi bhi ek tap me Player App preview kar sakte hain, aur LAUNCH 3 STARTER FREE & PAID TOURNAMENTS button se turant Free aur Paid matches live kar sakte hain.
+Player App (All Other Users): Players ko sirf Player App dikhega—Mobile Number, Free Fire IGN aur UID submit karne ke baad unka account Admin approval tak locked rahega, aur Room ID/Password sirf APPROVED players ko hi unlock honge.
+Complete step-by-step setup aur APK/ZIP export instructions SETUP_GUIDE.md me add kar diye gaye hain (AI Studio menu se direct APK/ZIP export kar sakte hain).
+App download kese hoga
+Gemini 4 Neon
+Ran for 6s
+Aap AI Studio ke top-right Settings / Export menu se directly APK / AAB generate aur download kar sakte hain (phone me install karne ke liye) ya poora Android project ZIP me download / GitHub par push kar sakte hain. Download karne se pehle aap right side me Streaming Android Emulator me app ko live test bhi kar sakte hain!
+Sab chiz sahi hai ab isme upar ke right side me coin purchase rakho jab tak admin ka parmishon na de tab tak coin uske account me nhi dikhana chahiye
+Gemini 4 Neon
+Ran for 5m 40s
 
-    - name: Grant execute permission for gradlew
-      run: chmod +x gradlew
-    - name: Build with Gradle
-      run: ./gradlew build
+Action history
+Thought for 59 seconds
+Edited 3 files
+firebase-blueprint.json
+firestore.rules
+firestore.test.js
+Thought for 9 seconds
+Read file
+Read 3 files: app/src/main/java/com/example/data/WarzoneModels.kt from line 74 to line 229,app/src/main/java/com/example/data/WarzoneRepository.kt from line 174 to line 259, and app/src/main/java/com/example/data/WarzoneRepository.kt from line 509 to line 584
+Thought for 9 seconds
+Read file
+Read 10 files: app/src/main/java/com/example/data/WarzoneModels.kt from line 0 to line 235,app/src/main/java/com/example/data/WarzoneRepository.kt from line 0 to line 838,app/src/main/java/com/example/viewmodel/WarzoneViewModel.kt from line 0 to line 543,app/src/main/res/values/strings.xml from line 0 to line 17,firestore.rules from line 174 to line 475,app/src/main/java/com/example/ui/player/PlayerPortalScreen.kt from line 0 to line 1020,app/src/main/java/com/example/ui/admin/AdminPanelScreen.kt from line 0 to line 1024,app/src/main/java/com/example/ui/components/WarzoneComponents.kt from line 0 to line 660,app/src/main/java/com/example/ui/admin/AdminPanelScreen.kt from line 919 to line 1024, and firestore.rules from line 119 to line 174
+Thought for 34 seconds
+Edited 4 files
+app/src/main/java/com/example/data/WarzoneModels.kt
+app/src/main/java/com/example/data/WarzoneRepository.kt
+app/src/main/java/com/example/viewmodel/WarzoneViewModel.kt
+app/src/main/res/values/strings.xml
+Thought for 49 seconds
+Edited 2 files
+app/src/main/java/com/example/ui/player/CoinPurchaseDialog.kt
+app/src/main/java/com/example/ui/player/PlayerPortalScreen.kt
+Thought for 43 seconds
+Edited 2 files
+app/src/main/java/com/example/ui/admin/AdminCoinsTab.kt
+app/src/main/java/com/example/ui/admin/AdminPanelScreen.kt
+Thought for 7 seconds
+Ran command
+(curl -s http://127.0.0.1:8085 >/dev/null || (nohup firebase emulators:start --only firestore --project demo-no-project >/tmp/firestore-emulator.log 2>&1 </dev/null & for i in $(seq 1 30); do curl -s http://127.0.0.1:8085 >/dev/null && break; sleep 1; done)) && FIRESTORE_EMULATOR_HOST="127.0.0.1:8085" node --test firestore.test.js
+<truncated 303 bytes>
+e414 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'create' @ L7, evaluation error at L269:24 for 'create' @ L269, false for 'update' @ L7, evaluation error at L286:24 for 'update' @ L286, false for 'create' @ L7, false for 'create' @ L269# Subtest: Email spoofing attack with email_verified=false is denied Admin privilegesok 2 - Email spoofing attack with email_verified=false is denied Admin privileges  ---  duration_ms: 181.960458  type: 'test'  ...# [2026-12-09T14:51:20.398Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e417 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'create' @ L7, evaluation error at L178:24 for 'create' @ L178, false for 'update' @ L7, evaluation error at L206:24 for 'update' @ L206, false for 'create' @ L7, false for 'create' @ L178# [2026-12-09T14:51:20.415Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e418 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'create' @ L7, false for 'create' @ L178, false for 'update' @ L7, evaluation error at L206:24 for 'update' @ L206, false for 'create' @ L7, false for 'create' @ L178# [2026-12-09T14:51:20.432Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e416 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'update' @ L7, evaluation error at L206:24 for 'update' @ L206, false for 'update' @ L7, false for 'update' @ L206# [2026-12-09T14:51:20.495Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e419 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'update' @ L7, evaluation error at L206:24 for 'update' @ L206, false for 'update' @ L7, false for 'update' @ L206# Subtest: Player can create PENDING profile but cannot self-approve, block, inflate stats, or inject ghost fieldsok 3 - Player can create PENDING profile but cannot self-approve, block, inflate stats, or inject ghost fields  ---  duration_ms: 293.404758  type: 'test'  ...# Subtest: Strict PII isolation: Player B cannot read Player A profile or list users; Admin canok 4 - Strict PII isolation: Player B cannot read Player A profile or list users; Admin can  ---  duration_ms: 332.60703  type: 'test'  ...# [2026-12-09T14:51:21.048Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e41f error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'update' @ L7, evaluation error at L206:24 for 'update' @ L206, false for 'update' @ L7, false for 'update' @ L206# Subtest: Admin can approve, reject, block, and unblock playersok 5 - Admin can approve, reject, block, and unblock players  ---  duration_ms: 217.073481  type: 'test'  ...# [2026-12-09T14:51:21.131Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e420 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'create' @ L7, evaluation error at L269:24 for 'create' @ L269, false for 'update' @ L7, evaluation error at L286:24 for 'update' @ L286, false for 'create' @ L7, false for 'create' @ L269# [2026-12-09T14:51:21.215Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e423 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'update' @ L7, evaluation error at L286:24 for 'update' @ L286, false for 'update' @ L7, false for 'update' @ L286# [2026-12-09T14:51:21.225Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e424 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'delete' @ L7, evaluation error at L298:24 for 'delete' @ L298, false for 'delete' @ L7, false for 'delete' @ L298# Subtest: Only Admin can create/edit/delete tournaments; players query with visibility == PUBLICok 6 - Only Admin can create/edit/delete tournaments; players query with visibility == PUBLIC  ---  duration_ms: 177.617973  type: 'test'  ...# [2026-12-09T14:51:21.317Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e426 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'create' @ L7, evaluation error at L344:24 for 'create' @ L344, false for 'update' @ L7, evaluation error at L366:24 for 'update' @ L366, false for 'create' @ L7, false for 'create' @ L344# [2026-12-09T14:51:21.359Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e427 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'create' @ L7, false for 'create' @ L344, false for 'update' @ L7, evaluation error at L366:24 for 'update' @ L366, false for 'create' @ L7, false for 'create' @ L344# [2026-12-09T14:51:21.388Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e428 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'update' @ L7, evaluation error at L366:24 for 'update' @ L366, false for 'update' @ L7, false for 'update' @ L366# Subtest: Pending or blocked player CANNOT register; Approved active player CAN register as PENDING onlyok 7 - Pending or blocked player CANNOT register; Approved active player CAN register as PENDING only  ---  duration_ms: 186.299809  type: 'test'  ...# [2026-12-09T14:51:21.602Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e42f error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'update' @ L7, evaluation error at L325:26 for 'update' @ L325, false for 'update' @ L7, false for 'update' @ L325# Subtest: Room ID & Password are STRICTLY locked to Admin and APPROVED tournament registrantsok 8 - Room ID & Password are STRICTLY locked to Admin and APPROVED tournament registrants  ---  duration_ms: 189.111463  type: 'test'  ...# [2026-12-09T14:51:21.716Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e432 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'create' @ L7, evaluation error at L383:24 for 'create' @ L383, false for 'update' @ L7, evaluation error at L396:24 for 'update' @ L396, false for 'create' @ L7, false for 'create' @ L383# Subtest: Results and user notifications enforce strict ownership and admin-only authoringok 9 - Results and user notifications enforce strict ownership and admin-only authoring  ---  duration_ms: 202.568928  type: 'test'  ...# [2026-12-09T14:51:21.882Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e437 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'update' @ L7, evaluation error at L206:24 for 'update' @ L206, false for 'update' @ L7, false for 'update' @ L206# [2026-12-09T14:51:21.919Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e438 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'create' @ L7, evaluation error at L445:24 for 'create' @ L445, false for 'update' @ L7, evaluation error at L462:24 for 'update' @ L462, false for 'create' @ L7, false for 'create' @ L445# [2026-12-09T14:51:21.936Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e439 error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'create' @ L7, false for 'create' @ L445, false for 'update' @ L7, evaluation error at L462:24 for 'update' @ L462, false for 'create' @ L7, false for 'create' @ L445# [2026-12-09T14:51:22.087Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e43a error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'update' @ L7, evaluation error at L462:24 for 'update' @ L462, false for 'update' @ L7, false for 'update' @ L462# [2026-12-09T14:51:22.205Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x2977e43d error. Code: 7 Message: 7 PERMISSION_DENIED: # false for 'update' @ L7, evaluation error at L462:24 for 'update' @ L462, false for 'update' @ L7, false for 'update' @ L462# Subtest: Player cannot self-credit coinBalance or self-approve coin purchase; only Admin can approve and credit coinsok 10 - Player cannot self-credit coinBalance or self-approve coin purchase; only Admin can approve and credit coins  ---  duration_ms: 401.978178  type: 'test'  ...1..10# tests 10# suites 0# pass 10# fail 0# cancelled 0# skipped 0- name: Setup Node.js environment
+  uses: actions/setup-node@v7.2.0
+  with:
+    # Version Spec of the version to use. Examples: 12.x, 10.15.1, >=10.15.0.
+    node-version: # optional
+    # File containing the version Spec of the version to use.  Examples: package.json, .nvmrc, .node-version, .tool-versions, mise.toml.
+    node-version-file: # optional
+    # Target architecture for Node to use. Examples: x86, x64. Will use system architecture by default.
+    architecture: # optional
+    # Set this option if you want the action to check for the latest available version that satisfies the version spec.
+    check-latest: # optional
+    # Allow alpha releases when no stable release matches the version spec.
+    allow-alpha: # optional
+    # Optional registry to set up for auth. Will set the registry in a project level .npmrc and .yarnrc file, and set up auth to read in from env.NODE_AUTH_TOKEN.
+    registry-url: # optional
+    # Optional scope for authenticating against scoped registries. Will fall back to the repository owner when using the GitHub Packages registry (https://npm.pkg.github.com/).
+    scope: # optional
+    # Used to pull node distributions from node-versions. Since there's a default, this is typically not supplied by the user. When running this action on github.com, the default value is sufficient. When running on GHES, you can pass a personal access token for github.com if you are experiencing rate limiting.
+    token: # optional, default is ${{ github.server_url == 'https://github.com' && github.token || '' }}
+    # Used to specify a package manager for caching in the default directory. Supported values: npm, yarn, pnpm.
+    cache: # optional
+    # Set to false to disable automatic caching. By default, caching is enabled when either devEngines.packageManager or the top-level packageManager field in package.json specifies npm as the package manager.
+    package-manager-cache: # optional, default is true
+    # Used to specify the path to a dependency file: package-lock.json, yarn.lock, etc. Supports wildcards or a list of file names for caching multiple dependencies.
+    cache-dependency-path: # optional
+    # Used to specify an alternative mirror to download Node.js binaries from
+    mirror: # optional
+    # The token used as Authorization header when fetching from the mirror
+    mirror-token: # optional# todo 0# duration_ms 3593.285432
